@@ -1,6 +1,6 @@
 # Homebrew tap
 
 ```
-brew install jamesdodd/tap/boundary
+brew install saltwickstudio/tap/boundary
 sudo boundary install
 ```

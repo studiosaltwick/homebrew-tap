@@ -1,8 +1,9 @@
 class Boundary < Formula
   desc "Keeps work apps, folders and websites out of your time off"
-  homepage "https://github.com/jamesdodd/boundary"
-  url "file:///private/tmp/claude-501/-Users-jamesdodd/b1dca1f1-d6d2-4b58-b922-09484e519b53/scratchpad/boundary-0.1.0.tar.gz"
-  sha256 "0ee886b0b41f6e2f3db4587556f1ba4ae38e24b259b2226af600557a2e05e5e9"
+  homepage "https://github.com/saltwickstudio/boundary"
+  url "https://github.com/saltwickstudio/boundary/archive/refs/tags/v0.1.0.tar.gz"
+  sha256 "eebc16910ad116f301cf2f1d27a3c5d4a46f34626ec2fb1a4842cb76898a11cf"
+  license "CC0-1.0"
 
   depends_on macos: :sonoma
 
