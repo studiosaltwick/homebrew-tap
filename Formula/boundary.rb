@@ -1,8 +1,8 @@
 class Boundary < Formula
   desc "Keeps work apps, folders and websites out of your time off"
   homepage "https://github.com/studiosaltwick/boundary"
-  url "https://github.com/studiosaltwick/boundary/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "50ca211de9894e48b3fb76ddb5124b38a1fad45d8960d80738066f2af4854638"
+  url "https://github.com/studiosaltwick/boundary/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "563945e681b273c2f5e11d8e12e6c1b05389fedd10455c9cfd6adcb5b3b2d9b3"
   license "CC0-1.0"
 
   depends_on macos: :sonoma
